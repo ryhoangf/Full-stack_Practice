@@ -1,0 +1,46 @@
+# IDE
+.vscode/
+.idea/
+
+# Dependencies
+node_modules/
+*/node_modules/
+
+# Build files
+build/
+dist/
+*/build/
+*/dist/
+
+# Environment variables
+.env
+.env.local
+.env.development
+.env.production
+
+# Logs
+npm-debug.log*
+yarn-debug.log*
+yarn-error.log*
+*.log
+
+# OS files
+.DS_Store
+Thumbs.db
+
+# MongoDB data
+mongodbdata/
+*/mongodbdata/
+
+# React
+student-management/.pnp
+student-management/.pnp.js
+student-management/coverage
+
+# Testing
+coverage/
+
+# Temporary files
+*.tmp
+*.temp
+.cache
